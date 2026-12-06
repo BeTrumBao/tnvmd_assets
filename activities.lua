@@ -1,18 +1,4 @@
--- ============================================================
--- CẤU HÌNH TRUNG TÂM SỰ KIỆN
--- Sửa trực tiếp file này rồi push lên GitHub, app sẽ tự tải.
---
--- status: "active" | "upcoming" | "ended"
--- startsAt: thời gian mở ISO 8601 (tự động mở khoá nút Nhận khi tới giờ)
--- endsAt: thời gian kết thúc ISO 8601 dùng để đếm ngược
--- bannerSkin: id skin dùng làm banner
--- banner: ảnh banner riêng, nếu có sẽ ưu tiên hơn bannerSkin
--- tasks: danh sách nhiệm vụ
---   progress / target: tiến độ hiện tại và mục tiêu
---   skin: id skin nhận được; khi Nhận đủ điều kiện app sẽ mở khoá skin
--- notices: danh sách thông báo hiển thị ở mục "Thông Báo"
---   title, subtitle, desc, time, link, highlights = { "..." }
--- ============================================================
+
 return {
   updated = "06/12/2026",
   categories = {
