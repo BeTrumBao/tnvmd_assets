@@ -1,4 +1,3 @@
-
 return {
   updated = "06/12/2026",
   categories = {
@@ -14,12 +13,13 @@ return {
       time = "06/12/2026 - 31/12/2026",
       accent = "#e879f9",
       highlights = {
-        "06/12/2026: Mở khoá Skin Chó KNS Hầu Gái (Đang mở)",
+        "06/12/2026: Mở khoá Skin Chó KNS Hầu Gái",
         "08/12/2026: Mở khoá Skin VMD Hầu Gái",
         "12/12/2026: Mở khoá Skin BTTT Hầu Gái",
         "16/12/2026: Mở khoá Skin DTHL Hầu Gái",
         "31/12/2026 (23:59): Kết thúc toàn bộ sự kiện hợp tác",
-    }
+      },
+    },
   },
   events = {
     {
