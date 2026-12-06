@@ -10,14 +10,14 @@ return {
       id = "collab_roadmap",
       title = "Lộ trình sự kiện hợp tác Hầu Gái X TNVMD",
       subtitle = "Lịch mở khoá bộ skin Hầu Gái theo từng đợt",
-      desc = "Sự kiện hợp tác Hầu Gái X TNVMD sẽ lần lượt mở khoá trang phục cho toàn bộ nhân vật theo đúng lịch trình dưới đây. Đến đúng ngày giờ, mục Hầu Gái X TNVMD sẽ tự động mở nút Nhận:",
+      desc = "Sự kiện hợp tác Hầu Gái X TNVMD sẽ lần lượt mở miễn phí trang phục hầu gái cho toàn bộ nhân vật theo lịch trình dưới đây",
       time = "06/12/2026 - 31/12/2026",
       accent = "#e879f9",
       highlights = {
         "06/12/2026: Mở khoá Skin Chó KNS Hầu Gái (Đang mở)",
-        "08/12/2026: Mở khoá Skin Hầu Gái Nhân Vật 1",
-        "12/12/2026: Mở khoá Skin Hầu Gái Nhân Vật 2",
-        "16/12/2026: Mở khoá Skin Hầu Gái Nhân Vật 3",
+        "08/12/2026: Mở khoá Skin VMD Hầu Gái",
+        "12/12/2026: Mở khoá Skin BTTT Hầu Gái",
+        "16/12/2026: Mở khoá Skin DTHL Hầu Gái",
         "31/12/2026 (23:59): Kết thúc toàn bộ sự kiện hợp tác",
       },
     },
@@ -50,7 +50,7 @@ return {
           id = "claim_maid_v4",
           title = "Skin Chó KNS Hầu Gái",
           desc = "Chó KNS Hầu Gái Loli Femboy",
-          icon = "gift",
+          icon = "bow",
           progress = 1,
           target = 1,
           reward = "Skin Chó KNS Hầu Gái",
@@ -61,8 +61,8 @@ return {
     {
       id = "maid_v1_release",
       category = "welfare",
-      title = "Nhận Skin Hầu Gái Nhân Vật 1",
-      subtitle = "Đợt mở khoá trang phục Hầu Gái cho Nhân Vật 1",
+      title = "Nhận Skin VMD Hầu Gái miễn phí",
+      subtitle = "Nhận miễn phí VMD Hầu Gái miễn phí cho nhân vật VMD của bạn",
       desc = "",
       status = "upcoming",
       time = "Mở từ 08/12/2026",
@@ -73,12 +73,12 @@ return {
       tasks = {
         {
           id = "claim_maid_v1",
-          title = "Skin Hầu Gái V1",
-          desc = "Trang phục Hầu Gái cho Nhân Vật 1",
+          title = "Skin VMD Hầu Gái",
+          desc = "Trang phục VMD Hầu Gái",
           icon = "bow",
           progress = 1,
           target = 1,
-          reward = "Skin Hầu Gái V1",
+          reward = "Trang phục VMD Hầu Gái",
           skin = "maid_v1",
         }
       },
@@ -86,8 +86,8 @@ return {
     {
       id = "maid_v2_release",
       category = "welfare",
-      title = "Nhận Skin Hầu Gái Nhân Vật 2",
-      subtitle = "Đợt mở khoá trang phục Hầu Gái cho Nhân Vật 2",
+      title = "Nhận Skin BTTT Hầu Gái miễn phí",
+      subtitle = "Nhận miễn phí BTTT Hầu Gái miễn phí cho nhân vật BTTT của bạn",
       desc = "",
       status = "upcoming",
       time = "Mở từ 12/12/2026",
@@ -98,12 +98,12 @@ return {
       tasks = {
         {
           id = "claim_maid_v2",
-          title = "Skin Hầu Gái V2",
-          desc = "Trang phục Hầu Gái cho Nhân Vật 2",
+          title = "Skin BTTT Hầu Gái",
+          desc = "Trang phục BTTT Hầu Gái",
           icon = "bow",
           progress = 1,
           target = 1,
-          reward = "Skin Hầu Gái V2",
+          reward = "Trang phục BTTT Hầu Gái",
           skin = "maid_v2",
         }
       },
@@ -111,8 +111,8 @@ return {
     {
       id = "maid_v3_release",
       category = "welfare",
-      title = "Nhận Skin Hầu Gái Nhân Vật 3",
-      subtitle = "Đợt mở khoá trang phục Hầu Gái cho Nhân Vật 3",
+      title = "Nhận Skin DTHL Hầu Gái miễn phí",
+      subtitle = "Nhận miễn phí DTHL Hầu Gái miễn phí cho nhân vật DTHL của bạn",
       desc = "",
       status = "upcoming",
       time = "Mở từ 16/12/2026",
@@ -123,12 +123,12 @@ return {
       tasks = {
         {
           id = "claim_maid_v3",
-          title = "Skin Hầu Gái V3",
-          desc = "Trang phục Hầu Gái cho Nhân Vật 3",
+          title = "Skin DTHL Hầu Gái",
+          desc = "Trang phục DTHL Hầu Gái cho Nhân Vật 3",
           icon = "bow",
           progress = 1,
           target = 1,
-          reward = "Skin Hầu Gái V3",
+          reward = "Skin DTHL Hầu Gái",
           skin = "maid_v3",
         }
       },
