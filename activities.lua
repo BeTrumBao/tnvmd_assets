@@ -19,19 +19,7 @@ return {
         "12/12/2026: Mở khoá Skin BTTT Hầu Gái",
         "16/12/2026: Mở khoá Skin DTHL Hầu Gái",
         "31/12/2026 (23:59): Kết thúc toàn bộ sự kiện hợp tác",
-      },
-    },
-    {
-      id = "welcome_notice",
-      title = "Chào mừng đến với Trung Tâm Sự Kiện",
-      subtitle = "Cập nhật tin tức, sự kiện & phúc lợi mới nhất",
-      desc = "Theo dõi mục Thông Báo để cập nhật nhanh các bản vá, skin mới, nền scene và sự kiện giới hạn thời gian.",
-      time = "06/12/2026",
-      highlights = {
-        "Mở khoá Skin Chó KNS Hầu Gái miễn phí tại mục Phúc Lợi.",
-        "Hỗ trợ đổi nền scene và xem trước trực tiếp nhân vật.",
-      },
-    },
+    }
   },
   events = {
     {
