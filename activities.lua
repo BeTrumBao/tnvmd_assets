@@ -15,7 +15,7 @@
 return {
   updated = "06/12/2026",
   categories = {
-    { id = "welfare", name = "Phúc Lợi", icon = "gift" },
+    { id = "welfare", name = "Hầu Gái X TNVMD", icon = "bow" },
     { id = "notice", name = "Thông Báo", icon = "notice" },
   },
   notices = {
