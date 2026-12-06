@@ -20,17 +20,5 @@ return {
       model = "res/skins/skin_v4.png",
       avatar = "res/skins/skin_v4.png",
       locked = true,
-    },
-    {
-      id = "maid_v1",
-      character = "v1",
-      name = "?",
-      desc = "?",
-      obtain = "?",
-      rarity = "epic",
-      model = "res/skins/skin_v1?.png",
-      avatar = "res/skins/skin_v1?.png",
-      locked = true,
     }
-  },
 }
