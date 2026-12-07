@@ -49,8 +49,8 @@ return {
     {
       id = "maid_v1_release",
       category = "welfare",
-      title = "Nhận Skin VMD Hầu Gái miễn phí",
-      subtitle = "Nhận miễn phí VMD Hầu Gái miễn phí cho nhân vật VMD của bạn",
+      title = "Nhận Skin VMD Hầu Gái và Nền VMD Hầu Gái miễn phí",
+      subtitle = "Nhận miễn phí VMD Hầu Gái và Nền VMD Hầu Gái miễn phí cho nhân vật VMD của bạn",
       desc = "",
       status = "upcoming",
       time = "Mở từ 08/12/2026",
@@ -68,6 +68,16 @@ return {
           target = 1,
           reward = "Trang phục VMD Hầu Gái",
           skin = "maid_v1",
+        },
+        {
+          id = "claim_res_v1_n1",
+          title = "Nền VMD Hầu Gái",
+          desc = "Nền VMD Hầu Gái",
+          icon = "bow",
+          progress = 1,
+          target = 1,
+          reward = "Nền VMD Hầu Gái",
+          background = "b1_n1_v1",
         }
       },
     },
