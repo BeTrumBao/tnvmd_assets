@@ -20,5 +20,17 @@ return {
       model = "res/skins/skin_v4.png",
       avatar = "res/skins/skin_v4.png",
       locked = true,
+    },
+    {
+      id = "maid_v1",
+      character = "v1",
+      name = "VMD Hầu Gái",
+      desc = "VMD Hầu Gái",
+      obtain = "Trung Tâm Sự Kiện",
+      rarity = "epic",
+      model = "res/skins/skin_v1.png",
+      avatar = "res/skins/skin_v1.png",
+      locked = true,
     }
+  },
 }
